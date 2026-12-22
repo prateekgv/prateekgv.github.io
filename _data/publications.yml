@@ -1,0 +1,219 @@
+sections:
+  - id: journals
+    title: Journals
+    works:
+      - lifelong-weight
+      - metagenomes
+      - dietary-restriction
+      - sleep-spindles
+      - physiological-aging
+      - signal-denoising
+      - gait-segmentation
+      - freezing-of-gait
+      - weather-radar
+      - indoor-localization
+  - id: conferences
+    title: Conferences
+    works:
+      - dual-foot-navigation
+      - heading-drift
+      - magnetic-field-angle
+      - magnetic-dipole
+      - bcd-adder
+  - id: posters
+    title: Posters
+    works:
+      - ashg2024-sleep-architecture
+      - passive-bistatic-radar
+  - id: thesis
+    title: Thesis
+    works:
+      - doctoral-thesis
+
+works:
+  lifelong-weight:
+    title: "Longitudinal analysis of body weight reveals homeostatic and adaptive traits linked to lifespan in diversity outbred mice"
+    authors: "**G. V. Prateek**, Z. Chen, K. Wright, A. Di Francesco, V. Jojic, G. A. Churchill, and A. Raj"
+    citation: "_Nature Communications_, vol. 17, article 1689, Jan. 2026"
+    year: 2026
+    venue: "Nature Communications"
+    summary: "Modeling lifelong weight trajectories to study how weight stability and recovery relate to lifespan."
+    links:
+      - label: Paper
+        url: "https://www.nature.com/articles/s41467-026-68392-6"
+      - label: Code
+        url: "https://github.com/calico/do_bwd"
+  metagenomes:
+    title: "Gut metagenomes reveal interactions between dietary restriction, ageing and the microbiome in genetically diverse mice"
+    authors: "L. Litichevskiy, M. Considine, J. Gill, *et al.*"
+    citation: "_Nature Microbiology_, vol. 10, pp. 1240–1257, March 2025"
+    year: 2025
+    links:
+      - label: Paper
+        url: "https://doi.org/10.1038/s41564-025-01963-3"
+  dietary-restriction:
+    title: "Dietary restriction impacts health and lifespan of genetically diverse mice"
+    authors: "A. Di Francesco, A. G. Deighan, L. Litichevskiy, *et al.*"
+    citation: "_Nature_, vol. 634, pp. 684–692, Oct. 2024"
+    year: 2024
+    venue: "Nature"
+    summary: "Comparing how five dietary regimens affect health and lifespan in a genetically diverse cohort."
+    links:
+      - label: Paper
+        url: "https://doi.org/10.1038/s41586-024-08026-3"
+  sleep-spindles:
+    title: "A personalized semi-automatic sleep spindle detection (PSASD) framework"
+    authors: "M. Kafashan, G. Gupte, P. Kang, O. Hyche, A. Luong, **G. V. Prateek**, Y. E. Ju, B. J. A. Palanca"
+    citation: "_Journal of Neuroscience Methods_, vol. 407, pp. 110064, 2024"
+    year: 2024
+    links:
+      - label: Paper
+        url: "https://www.sciencedirect.com/science/article/pii/S0165027024000098"
+      - label: Code
+        url: "https://github.com/kafashan/PSASD"
+  physiological-aging:
+    title: "Automated, high-dimensional evaluation of physiological aging and resilience in outbred mice"
+    authors: "Z. Chen, A. Raj, **G. V. Prateek**, A. Di Francesco, J. Liu, B. E. Keyes, G. Kolumam, V. Jojic, and A. Freund"
+    citation: "_eLife_, vol. 11, Apr 2022"
+    year: 2022
+    venue: "eLife"
+    summary: "Using home-cage monitoring to track changes in behavior, physiology, and resilience with age."
+    links:
+      - label: Paper
+        url: "https://elifesciences.org/articles/72664"
+      - label: Code
+        url: "https://github.com/calico/catnap"
+      - label: Video summary
+        url: "https://www.youtube.com/watch?v=ar7dTOgpAkQ"
+  signal-denoising:
+    title: "Sparsity-assisted signal denoising and pattern recognition in time-series data"
+    authors: "**G. V. Prateek**, Y. E. Ju, and A. Nehorai"
+    citation: "_Circuits, Systems, and Signal Processing_, vol. 41, pp. 249–298, Jan. 2022"
+    year: 2022
+    links:
+      - label: Paper
+        url: "https://rdcu.be/cnHD9"
+      - label: Code
+        url: "https://github.com/prateekgv/sasdpr"
+  gait-segmentation:
+    title: "Gait cycle validation and segmentation using inertial sensors"
+    authors: "**G. V. Prateek**, P. Mazzoni, G. M. Earhart, and A. Nehorai"
+    citation: "_IEEE Transactions on Biomedical Engineering_, vol. 67, no. 8, pp. 2132-2144, Aug. 2020"
+    year: 2020
+    links:
+      - label: PDF
+        url: "research/gaitseg/pdfs/%5BIEEEBME%5DPrateek_et_al-2019-Gait_Cycle_Val_and_Seg_using_Inertial_Sensors.pdf"
+      - label: Supplement
+        url: "research/gaitseg/pdfs/%5BIEEEBME%5DPrateek_et_al-2019-Supplemental_Material.pdf"
+      - label: Code
+        url: "https://github.com/prateekgv/sawd_gcvs"
+  freezing-of-gait:
+    title: "Modeling, detecting, and tracking freezing of gait in Parkinson disease using inertial sensors"
+    authors: "**G. V. Prateek**, I. Skog, M. E. McNeely, R. P. Duncan, G. M. Earhart, and A. Nehorai"
+    citation: "_IEEE Transactions on Biomedical Engineering_, vol. 65, no. 10, pp. 2152-2161, Oct. 2018"
+    year: 2018
+    links:
+      - label: PDF
+        url: "research/freezegait/pdfs/%5BIEEEBME%5DPrateek_et_al-2018-Modeling_Detecting_Tracking_Gait_Parkinson_TBME_2017.pdf"
+      - label: Supplement
+        url: "research/freezegait/pdfs/%5BIEEEBME%5DPrateek_et_al-2018-Supplemental_Material.pdf"
+      - label: Slides
+        url: "research/freezegait/pdfs/%5BSlides%5DPrateek_et_al-2018-FOG_Detection.pdf"
+  weather-radar:
+    title: "Target detection using weather radars and electromagnetic vector sensors"
+    authors: "**G. V. Prateek**, M. Hurtado, and A. Nehorai"
+    citation: "_Signal Processing_, vol. 137, pages 387-397, Aug 2017"
+    year: 2017
+    links:
+      - label: PDF
+        url: "research/wradaremvs/pdfs/%5BSigProc%5DPrateek_et_al-2017-Target_detection_using_weather_radar_and_EMVS.pdf"
+      - label: Slides
+        url: "research/wradaremvs/pdfs/%5BSlides%5DPrateek_2017-Target_detection_using_weather_radar_and_EMVS.pdf"
+  indoor-localization:
+    title: "A prototype of a first-responder indoor localization system"
+    authors: "K. V. S. Hari, J.O. Nilsson, I. Skog, P. Händel, J. Rantakokko, and **G. V. Prateek**"
+    citation: "_Journal of the Indian Institute of Science_, vol. no. 93(3), pp. 511-520, 2013"
+    year: 2013
+    links:
+      - label: PDF
+        url: "research/indoorpos/pdfs/%5BJofIISc%5DHari_et_al-2013-A_prototype_of_a_first_responder_localization_system.pdf"
+  dual-foot-navigation:
+    title: "Fusing the navigation information of dual foot-mounted zero-velocity-update-aided inertial navigation systems"
+    authors: "R. Girisha, **G. V. Prateek**, K. V. S. Hari, and P. Händel"
+    citation: "_International Conference on Signal Processing and Communications (SPCOM)_, Bangalore, 2014, pp. 1-6"
+    year: 2014
+    links:
+      - label: PDF
+        url: "research/indoorpos/pdfs/%5BIEEESPCOM%5DGirisha_et_al-2013-Fusing_the_navigation_information_of_dual_foot-mounted_ZUPT-aided_INS.pdf"
+      - label: Slides
+        url: "research/indoorpos/pdfs/%5BSlides%5DGirisha_et_al-Centroid_method.pdf"
+      - label: Code
+        url: "https://github.com/prateekgv/openshoe-centroid_method"
+  heading-drift:
+    title: "Data Fusion of dual foot-mounted INS to reduce the systematic heading drift"
+    authors: "**G. V. Prateek**, R. Girisha, K. V. S. Hari, and P. Händel"
+    citation: "_4th International Conference on Intelligent Systems, Modelling and Simulation_, Bangkok, 2013, pp. 208-213"
+    year: 2013
+    links:
+      - label: PDF
+        url: "research/indoorpos/pdfs/%5BIEEEISMS%5DPrateek_et_al-2013-Data_fusion_of_dual_foot-mounted_INS_to_reduce_systematic_heading_drift.pdf"
+      - label: Slides
+        url: "research/indoorpos/pdfs/%5BSlides%5DPrateek_et_al-Sphere_limit_method.pdf"
+      - label: Code
+        url: "https://github.com/prateekgv/openshoe-sphere_limit"
+  magnetic-field-angle:
+    title: "Classification of vehicles using magnetic field angle model"
+    authors: "**G. V. Prateek**, K. Nijil, and K. V. S. Hari"
+    citation: "_4th International Conference on Intelligent Systems, Modelling and Simulation_, Bangkok, 2013, pp. 214-219"
+    year: 2013
+    links:
+      - label: PDF
+        url: "research/vehclass/pdfs/%5BIEEEISMS%5DPrateek_et_al-2013-Classification_of_vehicles_using_magnetic_field_angle_model.pdf"
+      - label: Slides
+        url: "research/vehclass/pdfs/mfma_isms2013_hari.pdf"
+  magnetic-dipole:
+    title: "Classification of vehicles using magnetic dipole model"
+    authors: "**G. V. Prateek**, V. Rajkumar, K. Nijil, and K. V. S. Hari"
+    citation: "_TENCON IEEE Region 10 Conference_, Cebu, 2012, pp. 1-6"
+    year: 2012
+    links:
+      - label: PDF
+        url: "research/vehclass/pdfs/%5BIEEETENCON%5DPrateek_et_al-2012-Classification_of_vehicles_using_magnetic_dipole_model.pdf"
+      - label: Slides
+        url: "research/vehclass/pdfs/mdm_hari_tencon_final.pdf"
+  bcd-adder:
+    title: "A novel carry-look ahead approach to a unified BCD and binary adder/subtractor"
+    authors: "S. Veeramachaneni, M. Kirthi Krishan, **G. V. Prateek**, S. Sen, B. Sanklecha, and M. B. Srinivas"
+    citation: "_21st International Conference on VLSI Design (VLSID 2008)_, Hyderabad, 2008, pp. 547-552"
+    year: 2008
+  doctoral-thesis:
+    title: "A modular approach for modeling, detecting, and tracking freezing of gait in Parkinson disease using inertial sensors"
+    authors: "**Prateek Gundannavar Vijay**"
+    citation: "Ph.D. dissertation, Washington University in St. Louis, 2019. McKelvey School of Engineering Graduate Student Theses & Dissertations, no. 473."
+    year: 2019
+    links:
+      - label: Thesis
+        url: "https://doi.org/10.7936/2y8b-4s89"
+      - label: Slides
+        url: "https://drive.google.com/file/d/1Yl3xLPlsv1SGH9Lm4rRatLiW_--7Q2w2/view?usp=sharing"
+      - label: Demo 1
+        url: "https://drive.google.com/file/d/1q8_a7NXTSF0wmhASmSDAijUiBCvStcYg/view?usp=sharing"
+      - label: Demo 2
+        url: "https://drive.google.com/file/d/1mFmm6COp3jPqEiTJZZ0aHVn1Aoos94FU/view?usp=sharing"
+  ashg2024-sleep-architecture:
+    title: "Genetic determinants of sleep architecture inferred from accelerometer-based wearable devices in the UK Biobank"
+    authors: "**P. Gundannavar Vijay**, M. Cule, Z. Chen, M. Onsum, and A. Raj"
+    citation: "_ASHG 2024 Annual Meeting_, Denver, November 2024"
+    year: 2024
+    award: "Award-winning abstract"
+    links:
+      - label: Abstract
+        url: "https://www.ashg.org/wp-content/uploads/2024/10/ASHG2024-PosterAbstracts.pdf#page=2846"
+  passive-bistatic-radar:
+    title: "Passive bistatic radar using weather radars and electromagnetic vector sensors"
+    authors: "**G. V. Prateek**, M. Hurtado, and A. Nehorai"
+    citation: "_38th Conference on Radar Meteorology_, Chicago, Aug 2017"
+    year: 2017
+    links:
+      - label: Poster
+        url: "research/wradaremvs/pdfs/%5BPoster%5DPrateek_2017-Target_detection_using_weather_radar_and_EMVS.pdf"

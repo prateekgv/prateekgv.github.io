@@ -1,0 +1,45 @@
+---
+layout: research-home
+section: home
+selected_work:
+  - lifelong-weight
+  - dietary-restriction
+  - physiological-aging
+---
+<section class="hero" aria-labelledby="home-name">
+  <div class="intro">
+    <h1 id="home-name">Prateek Gundannavar Vijay</h1>
+    <p class="role">Senior Machine Learning Scientist <span>at <a href="https://www.calicolabs.com/">Calico Life Sciences</a></span></p>
+    <p class="lede">I use machine learning and statistical modeling to study aging, with a focus on what longitudinal data can tell us about health, resilience, and lifespan.</p>
+    <div class="profile-links">
+      <a href="https://scholar.google.com/citations?user=iYDlIgsAAAAJ"><span class="profile-icon icon-scholar" aria-hidden="true"></span> Google Scholar</a>
+      <a href="https://github.com/prateekgv"><span class="profile-icon icon-github" aria-hidden="true"></span> GitHub</a>
+      <a href="https://www.linkedin.com/in/prateekgv/"><span class="profile-icon icon-linkedin" aria-hidden="true"></span> LinkedIn</a>
+    </div>
+  </div>
+
+  <div class="hero-portrait">
+    <img src="assets/prateek-retouched.jpg" alt="Portrait of Prateek Gundannavar Vijay" width="1254" height="1254">
+  </div>
+</section>
+
+<section class="section-grid" aria-labelledby="selected-work">
+  <div class="section-heading">
+    <h2 id="selected-work">Selected work</h2>
+    <a href="publications/index.html">All publications <span aria-hidden="true">→</span></a>
+  </div>
+  <div class="papers">
+    {% for id in page.selected_work %}
+      {% include publication.html id=id selected=true root='./' %}
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section-grid about" aria-labelledby="home-about">
+  <div class="section-heading">
+    <h2 id="home-about">About</h2>
+  </div>
+  <div class="about-content">
+    <p>I earned my Ph.D. in electrical engineering at <a href="https://washu.edu/">Washington University in St. Louis</a>, where I worked with <a href="https://www.ese.wustl.edu/~nehorai/index.html">Prof. Arye Nehorai</a> on statistical signal processing and time-series analysis, with applications in biomedicine and passive radar. Before graduate school, I worked as a project associate with <a href="https://ece.iisc.ac.in/hari/">Prof. K. V. S. Hari</a> at the <a href="https://www.iisc.ac.in/">Indian Institute of Science</a> and as an associate engineer at Rockwell Collins, now part of <a href="https://www.rtx.com/collinsaerospace/">Collins Aerospace</a>.</p>
+  </div>
+</section>

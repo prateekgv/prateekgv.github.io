@@ -1,0 +1,23 @@
+{% assign work = site.data.publications.works[include.id] %}
+<article class="paper{% unless include.selected %} citation{% endunless %}"{% unless include.selected %} id="{{ include.id }}"{% endunless %}>
+  {% if include.selected %}
+    <p class="paper-meta">{{ work.venue | escape }} <span aria-hidden="true">·</span> {{ work.year }}</p>
+    {% assign paper = work.links | where: 'label', 'Paper' | first %}
+    <h3><a href="{{ paper.url | escape }}">{{ work.title | escape }}</a></h3>
+    <p class="summary">{{ work.summary | escape }}</p>
+  {% else %}
+    <h3>{{ work.title | escape }}</h3>
+    {% if work.authors %}<div class="paper-authors">{{ work.authors | markdownify }}</div>{% endif %}
+    {% if work.citation %}<div class="paper-venue">{{ work.citation | markdownify }}</div>{% endif %}
+    {% if work.award %}<p class="paper-award">{{ work.award | escape }}</p>{% endif %}
+  {% endif %}
+  {% if work.links %}
+    <div class="paper-links">
+      {% for link in work.links %}
+        {% if include.selected and link.label != 'Paper' and link.label != 'Code' %}{% continue %}{% endif %}
+        {% assign protocol = link.url | slice: 0, 8 %}
+        <a href="{% unless protocol == 'https://' %}{{ include.root }}{% endunless %}{{ link.url | escape }}" aria-label="{{ link.label }}: {{ work.title | escape }}">{{ link.label }}{% if protocol == 'https://' %} <span aria-hidden="true">↗</span>{% endif %}</a>
+      {% endfor %}
+    </div>
+  {% endif %}
+</article>

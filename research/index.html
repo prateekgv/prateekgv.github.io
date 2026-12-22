@@ -1,0 +1,82 @@
+---
+layout: research-home
+title: Research
+section: research
+root: ../
+description: Research on aging, longitudinal modeling, and statistical signal processing.
+calico_publications:
+  - lifelong-weight
+  - metagenomes
+  - dietary-restriction
+  - physiological-aging
+washu_biomedicine_publications:
+  - sleep-spindles
+  - signal-denoising
+  - gait-segmentation
+  - freezing-of-gait
+washu_radar_publications:
+  - weather-radar
+indoor_navigation_publications:
+  - indoor-localization
+  - dual-foot-navigation
+  - heading-drift
+vehicle_classification_publications:
+  - magnetic-field-angle
+  - magnetic-dipole
+---
+<header class="page-intro">
+  <h1>Research</h1>
+</header>
+
+<nav class="section-jump" aria-label="Research sections">
+  <a href="#at-calico">At Calico</a>
+  <a href="#at-washu">At WashU</a>
+  <a href="#at-iisc">At IISc</a>
+</nav>
+
+<section class="section-grid" aria-labelledby="at-calico">
+  <div class="section-heading">
+    <h2 id="at-calico">At Calico</h2>
+  </div>
+  <div class="research-group">
+    <h3>Aging, resilience, and lifespan</h3>
+    <p class="section-copy">We use longitudinal data from genetically diverse mice to study how physiology changes with age. Automated home-cage monitoring helped us quantify physiological aging and resilience, while modeling lifelong weight trajectories showed that mice that maintained stable weight tended to live longer. In related studies, we examined how dietary restriction affects health and survival, and how age, diet, and host genetics relate to differences in the gut microbiome.</p>
+    {% include research-publications.html ids=page.calico_publications %}
+  </div>
+</section>
+
+<section class="section-grid" aria-labelledby="at-washu">
+  <div class="section-heading">
+    <h2 id="at-washu">At WashU</h2>
+  </div>
+  <div>
+    <div class="research-group">
+      <h3>Biomedicine</h3>
+      <p class="section-copy">We used statistical signal processing to identify events in recordings of sleep and movement. In sleep EEG, we combined filtering, wavelets, and sparsity to detect K-complexes and sleep spindles. We also developed a detector that uses expert scoring to adapt to individual sleep recordings. To study gait, we used foot-mounted sensors to validate gait cycles, identify events such as heel strike and toe-off, and measure when episodes of freezing of gait began and how long they lasted in people with Parkinson disease.</p>
+      {% include research-publications.html ids=page.washu_biomedicine_publications %}
+    </div>
+    <div class="research-group">
+      <h3>Passive radars</h3>
+      <p class="section-copy">We studied whether a passive receiver could distinguish object reflections from background clutter using existing weather radar signals. We used simulations to evaluate the method’s robustness and identify its limits.</p>
+      {% include research-publications.html ids=page.washu_radar_publications %}
+    </div>
+  </div>
+</section>
+
+<section class="section-grid" aria-labelledby="at-iisc">
+  <div class="section-heading">
+    <h2 id="at-iisc">At IISc</h2>
+  </div>
+  <div>
+    <div class="research-group">
+      <h3>Indoor navigation systems</h3>
+      <p class="section-copy">We built a prototype to track first responders indoors where GPS is unavailable. It combined foot-mounted inertial navigation with distance measurements between responders and relayed helmet video to a command station. In two companion studies, we used the maximum separation between the feet to constrain their estimated positions. The sphere-limit method addressed heading drift, and experiments with the centroid method showed better positioning accuracy than running the two foot-mounted systems independently.</p>
+      {% include research-publications.html ids=page.indoor_navigation_publications %}
+    </div>
+    <div class="research-group">
+      <h3>Vehicle classification using magnetometers</h3>
+      <p class="section-copy">We collected magnetic signatures from passing cars and developed two ways to model them. The magnetic dipole model represents a vehicle as a series of magnetic sources. The field-angle model describes how the direction of the measured magnetic field changes as a car passes. Both studies used features from these models to classify cars with a linear support vector machine.</p>
+      {% include research-publications.html ids=page.vehicle_classification_publications %}
+    </div>
+  </div>
+</section>

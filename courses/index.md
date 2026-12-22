@@ -1,11 +1,14 @@
 ---
-layout: single
-author_profile: true
-comments: false
-title: false
+layout: research-home
+title: Courses and study groups
+root: ../
 ---
+<header class="page-intro">
+  <h1>Courses and study groups</h1>
+</header>
 
-### Washington University in St. Louis, Missouri, USA
+<article class="project-body" markdown="1">
+## Washington University in St. Louis, Missouri, USA
 * (FL '13) ESE 520 Probability and Stochastic Processes
 * (FL '13) Math 439 Linear Statistical Models
 * (FL '13) ESE 523 Information Theory
@@ -20,7 +23,7 @@ title: false
 * (FL '15) ESE 534 Special topics in Advanced Electrodynamics
 * (SP '16) ESE 513 Convex Optimization and Duality Theory
 
-### Study Groups at CSSIP, Washington University in St. Louis, Missouri, USA
+## Study Groups at CSSIP, Washington University in St. Louis, Missouri, USA
 * (FL '13) SG421 Introduction to Mathematical Statistics
 * (SP '14) SG521 Linear Statistical Models
 * (SU '14) SG522 Multivariate Statistical Analysis
@@ -28,3 +31,4 @@ title: false
 * (SP '18) Deep Learning
 
 FL -- Fall; SP -- Spring; SU -- Summer;
+</article>

@@ -1,0 +1,32 @@
+---
+layout: research-home
+title: Publications
+section: publications
+root: ../
+description: Journals, conferences, posters, and thesis by Prateek Gundannavar Vijay.
+---
+<header class="page-intro">
+  <h1>Publications</h1>
+  <div class="profile-links">
+    <a href="https://scholar.google.com/citations?user=iYDlIgsAAAAJ">Google Scholar <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+
+<nav class="section-jump" aria-label="Publication sections">
+  {% for section in site.data.publications.sections %}
+    <a href="#{{ section.id }}">{{ section.title }}</a>
+  {% endfor %}
+</nav>
+
+{% for section in site.data.publications.sections %}
+<section class="section-grid bibliography" aria-labelledby="{{ section.id }}">
+  <div class="section-heading">
+    <h2 id="{{ section.id }}">{{ section.title }}</h2>
+  </div>
+  <div class="papers">
+    {% for id in section.works %}
+      {% include publication.html id=id root=page.root %}
+    {% endfor %}
+  </div>
+</section>
+{% endfor %}

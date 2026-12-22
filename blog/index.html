@@ -1,0 +1,20 @@
+---
+layout: research-home
+title: Blog
+section: blog
+root: ../
+---
+<header class="page-intro">
+  <h1>Blog</h1>
+</header>
+
+<div class="blog-posts">
+  {% for post in site.posts %}
+    <article class="paper">
+      <p class="paper-meta"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%B %-d, %Y' }}</time></p>
+      <h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
+    </article>
+  {% else %}
+    <p class="section-copy">No posts yet.</p>
+  {% endfor %}
+</div>

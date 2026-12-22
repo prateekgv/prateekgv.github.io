@@ -1,0 +1,14 @@
+<ul class="project-list">
+  {% for id in include.ids %}
+    {% assign work = site.data.publications.works[id] %}
+    {% assign paper = work.links | where: 'label', 'Paper' | first %}
+    {% assign pdf = work.links | where: 'label', 'PDF' | first %}
+    <li>
+      {% if paper %}
+        <a href="{{ paper.url | escape }}">{{ work.title | escape }} <span aria-hidden="true">↗</span></a>
+      {% else %}
+        <a href="{{ page.root }}{{ pdf.url | escape }}">{{ work.title | escape }}</a>
+      {% endif %}
+    </li>
+  {% endfor %}
+</ul>
