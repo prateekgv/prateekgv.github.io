@@ -2,6 +2,7 @@ title: Prateek Gundannavar Vijay
 description: Senior Machine Learning Scientist at Calico Life Sciences, studying aging through longitudinal data.
 lang: en
 url: "https://prateekgv.github.io"
+google_analytics: "G-LT5VSTTFW9"
 exclude:
   - Gemfile
   - Gemfile.lock
