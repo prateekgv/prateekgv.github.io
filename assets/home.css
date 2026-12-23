@@ -151,6 +151,7 @@
 #prateek-site .summary { color: var(--muted); margin-top: .42rem; font-size: .92rem; }
 #prateek-site .paper-links { display: flex; flex-wrap: wrap; gap: .25rem 1rem; margin-top: .5rem; font-size: .8rem; font-weight: 600; }
 #prateek-site .about-content p { max-width: 42rem; color: var(--muted); }
+#prateek-site .about-content p + p { margin-top: .8rem; }
 
 #prateek-site footer {
   display: flex;
